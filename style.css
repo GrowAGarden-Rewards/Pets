@@ -1,0 +1,111 @@
+/* Import Retro 8-Bit Font */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+/* Global Styles */
+body {
+  background: #000; /* Retro black background */
+  font-family: 'Press Start 2P', monospace;
+  color: #00ff66; /* Neon green text */
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  font-size: 10px;
+}
+
+/* Main Container */
+.container {
+  background: #111;
+  border: 0px solid #00ff66;
+  padding: 20px;
+  max-width: 480px;
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00ff66, inset 0 0 10px #004d1a;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 12px;
+  color: #ffeb3b;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #ffeb3b;
+}
+
+/* Rewards Section */
+.rewards {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.reward {
+  background: #222;
+  border: 2px solid #00ff66;
+  padding: 12px;
+  border-radius: 8px;
+  flex: 1;
+  box-shadow: 0 0 10px #00ff66;
+}
+
+.reward img {
+  width: 64px;
+  height: 64px;
+  margin-bottom: 10px;
+}
+
+.reward-name {
+  font-size: 8px;
+  color: #fff;
+}
+
+/* Buttons */
+.claim-btn {
+  background: #4BB54C;
+}
+
+.claim-btn:hover {
+  transform: scale(1.05);
+  background: #33ff99;
+}
+
+
+/* Leaderboard Box */
+.leaderboard {
+  margin-top: 50px;
+  background: #000;
+  padding: 50px;
+  border-radius: 6px;
+  border: 2px solid #00ff66;
+  box-shadow: 0 0 12px #00ff66;
+}
+
+.leaderboard h3 {
+  font-size: 10px;
+  color: #00ff66;
+  margin-bottom: 10px;
+}
+
+/* Log Box */
+.log-box {
+  background: #111;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 8px;
+  color: #00ff66;
+  max-height: 160px;
+  overflow-y: auto;
+  box-shadow: inset 0 0 8px #00ff66;
+}
+
+.log-entry {
+  margin-bottom: 6px;
+  text-shadow: 0 0 4px #00ff66;
+}
+
+/* Hidden Toggle */
+.hidden {
+  display: none;
+}
+
